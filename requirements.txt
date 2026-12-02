@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+matplotlib
+pyarrow
+numba
+jupyter
+scikit-learn
+stable-baselines3
+gymnasium
+torch
